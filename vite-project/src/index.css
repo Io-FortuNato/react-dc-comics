@@ -1,0 +1,13 @@
+* { margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.title {
+    margin-top: 0 !important;     /* Rimuove il margine superiore */
+    margin-bottom: 0 !important;  /* Rimuove il margine inferiore */
+    color: white !important;
+    background-color: black;
+    padding: 36px;
+}
+

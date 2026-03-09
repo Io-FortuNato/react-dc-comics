@@ -3,7 +3,9 @@ export default function AppFooter(){
 
   return (
     <footer> 
-      Header
+      <div className="list">
+
+      </div>
     </footer>
   )
 }
