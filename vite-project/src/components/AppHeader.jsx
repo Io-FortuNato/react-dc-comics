@@ -3,7 +3,7 @@ export default function AppHeader(){
 
   return (
     <header> 
-      <nav className="container d-flex align-items-center justify-content-between">
+      <nav className="navHeader container d-flex align-items-center justify-content-between">
 
         {/* Logo */}
         <img src="/img/dc-logo.png" alt="DC Logo" />

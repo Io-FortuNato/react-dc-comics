@@ -3,8 +3,8 @@ export default function AppMain() {
 
   return (
     <main>
-      <p className="title">
-        Content goes here
+      <p className="title text-white">
+       Content goes here
       </p>
       <div className="navbar navbar-dark bg-primary p-5">
         <div className="container">
