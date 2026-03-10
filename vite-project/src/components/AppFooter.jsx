@@ -62,6 +62,7 @@ export default function AppFooter() {
                 </ul>
               </div>
             </div>
+            <img src="/img/dc-logo-bg.png" className="imgFoot" alt="" />
           </div>
         </div>
       </div>

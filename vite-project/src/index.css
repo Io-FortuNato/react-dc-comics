@@ -7,6 +7,16 @@ body {
     min-height: 100%;
 }
 
+ul li a{
+  text-decoration: none;
+  color: inherit;
+}
+
+.imgHeader {
+  width: 60px;
+  margin: 10px 10px 10px;
+}
+
 .title {
     margin-top: 0 !important;
     margin-bottom: 0 !important;
@@ -21,7 +31,7 @@ body {
     background-size: cover;
     background-position: center;
     width: 100%;
-    height: 400px;
+    min-height: 400px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -30,15 +40,15 @@ body {
 
 .lists-wrapper {
   display: flex;
-  gap: 80px; /* Distanza tra le colonne */
-  align-items: flex-start; /* Allineamento verticale top */
+  gap: 80px; 
+  align-items: flex-start; 
 }
 
 /* Colonne singole */
 .list-column {
   display: flex;
-  flex-direction: column; /* Lista sopra e sotto nella stessa colonna */
-  gap: 30px; /* Spazio tra le liste nella stessa colonna */
+  flex-direction: column; 
+  gap: 30px; 
 }
 
 /* Stile delle liste */
@@ -60,13 +70,35 @@ body {
     display: flex;
     justify-content: space-between; 
     align-items: center; 
-    
+    background-color: rgba(0, 0, 0, 0.789);
+    padding: 20px;
 }
 
-
-.btn-footer {
-  border-color: solid blue 8px;
-  background-color: none;
+.btnFooter {
+  border-color: solid blue 16px;
+  background-color: rgba(0, 0, 0, 0.022);
   color: white;
-  padding: 10px;
+  padding: 8px;
+}
+
+.background-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 40px;
+}
+
+.lists-wrapper{
+  display: flex;
+  gap: 40px;
+}
+
+.dc-logo{
+  height: 300px;
+}
+
+.img-group {
+  color: rgb(0, 51, 255);
+  display: flex;
+  gap: 15px;
 }

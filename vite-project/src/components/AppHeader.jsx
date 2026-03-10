@@ -6,7 +6,7 @@ export default function AppHeader(){
       <nav className="navHeader container d-flex align-items-center justify-content-between">
 
         {/* Logo */}
-        <img src="/img/dc-logo.png" alt="DC Logo" />
+        <img src="/img/dc-logo.png" className="imgHeader" alt="DC Logo" />
 
         {/* Menu */}
         <ul className="d-flex gap-4 list-unstyled m-0">
